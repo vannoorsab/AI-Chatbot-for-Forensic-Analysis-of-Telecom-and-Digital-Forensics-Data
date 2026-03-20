@@ -1,0 +1,80 @@
+/* Premium UI Styles for ATP-Police System */
+
+:root {
+    --primary-gradient: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+    --bg-dark: #0f172a;
+    --card-glass: rgba(30, 41, 59, 0.7);
+    --accent-red: #f43f5e;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+.stApp {
+    background: radial-gradient(circle at top right, #1e293b, #0f172a);
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* Glassmorphism Cards */
+div[data-testid="stMetric"] {
+    background: var(--card-glass) !important;
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 24px !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-5px);
+    border: 1px solid rgba(0, 210, 255, 0.3);
+}
+
+/* Sidebar Customization */
+section[data-testid="stSidebar"] {
+    background-color: rgba(15, 23, 42, 0.95) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Premium Buttons */
+.stButton>button {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 12px 24px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    width: 100%;
+}
+
+.stButton>button:hover {
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.4);
+    transform: scale(1.02);
+}
+
+/* Header Styling */
+h1, h2, h3 {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600 !important;
+}
+
+/* Tables and Dataframes */
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.stApp > div {
+    animation: fadeIn 0.8s ease-out;
+}
