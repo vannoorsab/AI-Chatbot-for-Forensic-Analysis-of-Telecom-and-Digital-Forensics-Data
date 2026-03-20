@@ -1,16 +1,32 @@
-# v0 sandbox internal files
+# ---- Node / Next.js ----
+node_modules/
+.next/
+.vercel/
+pnpm-lock.yaml
+package-lock.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ---- Databases ----
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Environment ----
+.env*.local
+.env
+
+# ---- IDE / OS ----
+.DS_Store
+.snowflake/
+.v0-trash/
+*.user-config.*
 __v0_runtime_loader.js
 __v0_devtools.tsx
 __v0_jsx-dev-runtime.ts
-.snowflake/
-.v0-trash/
-.vercel/
-next.user-config.*
-
-# Environment variables
-.env*.local
-
-# Common ignores
-node_modules/
-.next/
-.DS_Store

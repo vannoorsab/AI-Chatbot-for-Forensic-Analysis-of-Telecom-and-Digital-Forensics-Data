@@ -10,8 +10,8 @@ import networkx as nx
 
 # Page Config
 st.set_page_config(
-    page_title="ATP-Police | Intelligence System",
-    page_icon="🚔",
+    page_title="Forensic AI | Telecom Data Analysis",
+    page_icon="🤖",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -39,8 +39,8 @@ if "selected_case" not in st.session_state:
     st.session_state.selected_case = None
 
 # Sidebar Navigation
-st.sidebar.title("🚔 ATP-Police")
-st.sidebar.subheader("Intelligence System")
+st.sidebar.title("🤖 Forensic AI")
+st.sidebar.subheader("Telecom Data Analysis")
 
 # Quick Create Case
 with st.sidebar.expander("➕ Quick Create Case"):
